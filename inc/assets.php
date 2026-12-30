@@ -130,9 +130,9 @@ add_action(
 			'<link rel="icon" href="%1$s" sizes="any">' . "\n"
 			. '<link rel="icon" type="image/png" href="%2$s" sizes="192x192">' . "\n"
 			. '<link rel="apple-touch-icon" href="%3$s">' . "\n",
-			esc_url( home_url( '/favicon.ico' ) ),
-			esc_url( $img . 'icon-192.png' ),
-			esc_url( $img . 'apple-touch-icon.png' )
+			esc_url( $img . 'favicon.ico?v=14b' ),
+			esc_url( $img . 'icon-192.png?v=14b' ),
+			esc_url( $img . 'apple-touch-icon.png?v=14b' )
 		);
 	},
 	2
